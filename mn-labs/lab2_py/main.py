@@ -10,4 +10,4 @@ for i in range(1, num + 1):
 				print(i, "ne proste")
 				break
 		else:
-			print(i, "Proste")			
+			print(y, "Proste")			
