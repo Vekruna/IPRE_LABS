@@ -1,7 +1,7 @@
 import random
 
 def get_students():
-    return ["Студент1", "Студент2", "Студент3", "Студент4", "Студент5"]
+    return ["Куку", "Дмитрук", "Шевчук", "Андрієць", "Богданюк"]
 
 def get_labs():
     return (1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
@@ -35,7 +35,6 @@ def get_summary(scores):
     return result
 
 def sort_summary(summary, column):
-    # column: 0 - прізвище, 1 - максимум, 2 - мінімум, 3 - середній бал
     if column == 0:
         return sorted(summary, key=lambda row: row[0])
     return sorted(summary, key=lambda row: row[column], reverse=True)
